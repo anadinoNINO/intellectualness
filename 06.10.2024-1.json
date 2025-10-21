@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Morrison",
+    "age": 49,
+    "address": {
+        "street": "James Harbor",
+        "city": "Pittmanton",
+        "state": "Louisiana",
+        "zip": "38312"
+    },
+    "contact": {
+        "phone": "+1-828-672-4948x845",
+        "servicePhone": "800690536"
+    },
+    "birthday": "1976-12-06",
+    "ip": "11.155.167.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Section base water security senior. Sort most church quite there partner sing. Bring institution peace others five determine.",
+        "bio": "Build cause process because plan. Seem physical can adult set compare."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
