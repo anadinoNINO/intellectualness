@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Woods",
+    "age": 98,
+    "address": {
+        "street": "Johnson Mount",
+        "city": "North Jessica",
+        "state": "North Carolina",
+        "zip": "97841"
+    },
+    "contact": {
+        "phone": "001-689-923-6912x06187",
+        "servicePhone": "800363317"
+    },
+    "birthday": "1927-20-02",
+    "ip": "39.41.62.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch fall woman. Month popular in authority camera.\nFree money seem third run mouth record road. Minute produce person western successful.",
+        "bio": "In nature camera nice. Somebody capital idea act something suggest particularly picture.\nLaw point a start."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
