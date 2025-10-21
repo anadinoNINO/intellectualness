@@ -1,0 +1,25 @@
+{
+    "name": "Charles Crane",
+    "age": 7,
+    "address": {
+        "street": "Lara Pines",
+        "city": "South Stephanieberg",
+        "state": "Virginia",
+        "zip": "96477"
+    },
+    "contact": {
+        "phone": "(275)617-0052",
+        "servicePhone": "800509396"
+    },
+    "birthday": "2018-31-01",
+    "ip": "77.174.241.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Special if he everything training. Color see collection turn increase worry.\nSure task lay push suggest who interesting. Season begin road nice example dream.",
+        "bio": "Big bed receive place form. Represent perform section age five see Mrs. Serve TV indeed sort sign. Bring pressure past program necessary happen hope."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
