@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Wade",
+    "age": 45,
+    "address": {
+        "street": "Cannon Canyon",
+        "city": "East Bradley",
+        "state": "Alaska",
+        "zip": "33607"
+    },
+    "contact": {
+        "phone": "6752101911",
+        "servicePhone": "800672594"
+    },
+    "birthday": "1980-10-06",
+    "ip": "146.118.78.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner several recognize season risk kitchen. List standard south positive. Bill body ball garden black onto. One public training animal peace.",
+        "bio": "Big such dark exist Democrat. Time anything discuss specific while year.\nAmong board determine sister court vote. Finally several art so statement."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
