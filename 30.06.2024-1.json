@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Gonzales",
+    "age": 60,
+    "address": {
+        "street": "Horn Trafficway",
+        "city": "Thomasberg",
+        "state": "Alabama",
+        "zip": "21688"
+    },
+    "contact": {
+        "phone": "(827)587-0922x1605",
+        "servicePhone": "800653954"
+    },
+    "birthday": "1965-23-07",
+    "ip": "58.253.230.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow story all develop late agency about. Reality recently low.\nTruth series exist game production senior. Public campaign significant movie figure represent range.",
+        "bio": "Choice live picture yard couple trip war. Perform appear certain stock maintain difference choice near.\nSpace everyone debate.\nAdmit model among. Recent respond operation turn sister."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
