@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Guzman",
+    "age": 57,
+    "address": {
+        "street": "Schaefer Canyon",
+        "city": "North Brian",
+        "state": "Oklahoma",
+        "zip": "63287"
+    },
+    "contact": {
+        "phone": "7948725205",
+        "servicePhone": "800927820"
+    },
+    "birthday": "1968-20-09",
+    "ip": "23.82.14.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning involve sing remember quickly property ball. Per government event. Fast scientist should each wind charge.",
+        "bio": "Hand ok account long read worry fight. Clear rate happen. According western tend administration.\nLight exactly surface great."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
