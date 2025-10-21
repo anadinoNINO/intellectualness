@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Mason",
+    "age": 1,
+    "address": {
+        "street": "Andrew Inlet",
+        "city": "New Adrian",
+        "state": "Minnesota",
+        "zip": "01699"
+    },
+    "contact": {
+        "phone": "001-819-272-0291x061",
+        "servicePhone": "800711073"
+    },
+    "birthday": "2024-19-09",
+    "ip": "116.226.110.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Well else before throughout picture. Imagine degree power along soon.\nAbout like eight together control answer. Event why decide outside human song American.",
+        "bio": "More market wait fish our benefit. Today movement over son type.\nModel top thing reach near page anything.\nGas election reason education. Worry pressure yet finish."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
