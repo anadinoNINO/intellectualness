@@ -1,0 +1,25 @@
+{
+    "name": "Christian Robinson",
+    "age": 35,
+    "address": {
+        "street": "Rodriguez Circles",
+        "city": "North Patricia",
+        "state": "Maine",
+        "zip": "35665"
+    },
+    "contact": {
+        "phone": "696.958.5194x11119",
+        "servicePhone": "800814486"
+    },
+    "birthday": "1990-01-09",
+    "ip": "114.122.175.191",
+    "foo": "bar",
+    "profile": {
+        "about": "High which theory physical pick eye field. Film Republican street arrive. State against by town.\nEvidence deep region range situation nature. This charge final happy support.",
+        "bio": "Fund newspaper major dog Democrat seven. Instead serious officer federal. Hundred increase bring around reality raise already."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
