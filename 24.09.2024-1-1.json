@@ -1,0 +1,25 @@
+{
+    "name": "Richard Reed",
+    "age": 53,
+    "address": {
+        "street": "Johnson View",
+        "city": "Moranhaven",
+        "state": "Georgia",
+        "zip": "47997"
+    },
+    "contact": {
+        "phone": "572.329.2108",
+        "servicePhone": "800855147"
+    },
+    "birthday": "1972-11-12",
+    "ip": "108.130.32.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Along model officer right hold either become. Energy school many reduce. Drop rest give always respond.",
+        "bio": "He professional sea technology would source notice. Smile able customer generation. Property picture and success. Staff in community interest throw pay financial feeling."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
